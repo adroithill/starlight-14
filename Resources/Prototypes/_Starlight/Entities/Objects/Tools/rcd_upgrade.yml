@@ -1,0 +1,66 @@
+- type: entity
+  id: BaseRCDUpgrade
+  parent: BaseItem
+  name: RCD modkit
+  description: A modkit for a rapid construction device.
+  abstract: true
+  components:
+  - type: Sprite
+    sprite: _Starlight/Objects/Tools/rcd_upgrade.rsi
+  - type: Item
+    size: Small
+  - type: StaticPrice
+    price: 750
+  - type: Tag
+    tags:
+    - RCDUpgrade
+
+- type: entity
+  id: RCDUpgradeSpeed
+  parent: BaseRCDUpgrade
+  name: RCD modkit (speed)
+  components:
+  - type: Sprite
+    layers:
+    - state: base
+    - state: overlay-1
+
+- type: entity
+  id: RCDUpgradeCapacity
+  parent: BaseRCDUpgrade
+  name: RCD modkit (capacity)
+  components:
+  - type: Sprite
+    layers:
+    - state: base
+    - state: overlay-2
+
+- type: entity
+  id: RCDUpgradeRecharge
+  parent: BaseRCDUpgrade
+  name: RCD modkit (recharge)
+  components:
+  - type: Sprite
+    layers:
+    - state: base
+    - state: overlay-3
+
+- type: entity
+  id: RCDUpgradeCost
+  parent: BaseRCDUpgrade
+  name: RCD modkit (cost)
+  components:
+  - type: Sprite
+    layers:
+    - state: base
+    - state: overlay-4
+
+- type: entity
+  id: RCDUpgradeSyndie
+  parent: BaseRCDUpgrade
+  name: syndicate RCD modkit
+  components:
+  - type: Sprite
+    layers:
+    - state: syndie
+    - state: overlay-5
